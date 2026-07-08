@@ -1,0 +1,38 @@
+{
+  "cotton": {
+    "weeklyRequirement_mm": 35,
+    "criticalStage": "Boll formation",
+    "deficitAction": "Apply 2-inch mulch layer with available crop residue to reduce evaporation. Reduce irrigation interval to 3 days if borewell available.",
+    "severeDeficitAction": "Irrigate immediately from any available source. If no water source, contact RSK for emergency drought relief and crop insurance guidance."
+  },
+  "redgram": {
+    "weeklyRequirement_mm": 15,
+    "criticalStage": "Flowering",
+    "deficitAction": "Red gram is drought-tolerant — no immediate irrigation needed. Apply light mulch around plant base to conserve soil moisture.",
+    "severeDeficitAction": "Apply heavy mulch layer. Monitor closely for leaf curling and wilting. Contact RSK if wilting persists beyond 3 days."
+  },
+  "paddy": {
+    "weeklyRequirement_mm": 60,
+    "criticalStage": "Panicle initiation",
+    "deficitAction": "Maintain 2-3cm standing water in field. If borewell available, irrigate today. Otherwise let field dry to hairline cracks and apply life-saving irrigation when water is available.",
+    "severeDeficitAction": "URGENT: Paddy cannot survive prolonged dry spell at panicle stage. Arrange emergency irrigation immediately or contact RSK for crop loss assessment and insurance claim."
+  },
+  "maize": {
+    "weeklyRequirement_mm": 40,
+    "criticalStage": "Tasseling and silking",
+    "deficitAction": "Apply mulch between rows. Irrigate with available borewell water; prioritize tasseling-stage plots over vegetative-stage plots.",
+    "severeDeficitAction": "URGENT: Emergency irrigation essential at tasseling stage. Yield loss of 6-8% per day of stress. Contact RSK for crop loss assessment."
+  },
+  "groundnut": {
+    "weeklyRequirement_mm": 20,
+    "criticalStage": "Peg penetration and pod formation",
+    "deficitAction": "Conserve soil moisture — apply mulch layer. Avoid disturbing soil around plants as pegs are entering ground.",
+    "severeDeficitAction": "Apply thick mulch and light irrigation if any source available. Peg formation will be severely affected. Contact RSK if stress continues beyond 5 days."
+  },
+  "chilli": {
+    "weeklyRequirement_mm": 30,
+    "criticalStage": "Flowering and fruit set",
+    "deficitAction": "Irrigate with drip or sprinkler if available. Apply 50% more mulch around base of plants to reduce soil temperature and retain moisture.",
+    "severeDeficitAction": "URGENT: Emergency drip irrigation needed. Flower and fruit drop is likely without immediate water. Contact RSK for guidance on salvaging remaining crop."
+  }
+}

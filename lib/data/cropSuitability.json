@@ -1,0 +1,188 @@
+[
+  {
+    "id": "cotton",
+    "name": "Cotton",
+    "soilCompatibility": {
+      "Black cotton": 0.95,
+      "Red loamy": 0.55,
+      "Alluvial": 0.45,
+      "Sandy": 0.2
+    },
+    "minViableAcreage": 1,
+    "minViableReason": "Cotton needs min 1 acre for mechanized picking and economically viable ginning lot sizes.",
+    "waterNeedCategory": "Medium",
+    "waterNeedMmPerWeek": 35,
+    "typicalYieldPerAcre": "8-12 quintals",
+    "marketPrice": "₹6,000-7,200/quintal MSP",
+    "growingSeason": "Kharif (Jun-Nov)",
+    "groundwaterDepthSuitability": {
+      "shallow": {
+        "rangeDescription": "< 10 meters",
+        "score": 0.9
+      },
+      "medium": {
+        "rangeDescription": "10-30 meters",
+        "score": 0.7
+      },
+      "deep": {
+        "rangeDescription": "> 30 meters",
+        "score": 0.4
+      }
+    }
+  },
+  {
+    "id": "redgram",
+    "name": "Red Gram / Kandi",
+    "soilCompatibility": {
+      "Black cotton": 0.7,
+      "Red loamy": 0.9,
+      "Alluvial": 0.5,
+      "Sandy": 0.55
+    },
+    "minViableAcreage": 0.25,
+    "minViableReason": "Red gram is a low-input pulse that can be viably grown on small plots alongside other crops.",
+    "waterNeedCategory": "Low",
+    "waterNeedMmPerWeek": 15,
+    "typicalYieldPerAcre": "3-5 quintals",
+    "marketPrice": "₹6,600-7,000/quintal MSP",
+    "growingSeason": "Kharif (Jun-Dec)",
+    "groundwaterDepthSuitability": {
+      "shallow": {
+        "rangeDescription": "< 10 meters",
+        "score": 0.95
+      },
+      "medium": {
+        "rangeDescription": "10-30 meters",
+        "score": 0.85
+      },
+      "deep": {
+        "rangeDescription": "> 30 meters",
+        "score": 0.7
+      }
+    }
+  },
+  {
+    "id": "paddy",
+    "name": "Paddy (Rice)",
+    "soilCompatibility": {
+      "Black cotton": 0.75,
+      "Red loamy": 0.5,
+      "Alluvial": 0.95,
+      "Sandy": 0.15
+    },
+    "minViableAcreage": 0.5,
+    "minViableReason": "Paddy needs leveled bunded fields for standing water; 0.5 acre is the minimum for efficient water management.",
+    "waterNeedCategory": "High",
+    "waterNeedMmPerWeek": 60,
+    "typicalYieldPerAcre": "20-28 quintals",
+    "marketPrice": "₹2,183-2,300/quintal MSP (common grade)",
+    "growingSeason": "Kharif (Jun-Oct) / Rabi (Nov-Mar)",
+    "groundwaterDepthSuitability": {
+      "shallow": {
+        "rangeDescription": "< 10 meters",
+        "score": 0.95
+      },
+      "medium": {
+        "rangeDescription": "10-30 meters",
+        "score": 0.5
+      },
+      "deep": {
+        "rangeDescription": "> 30 meters",
+        "score": 0.15
+      }
+    }
+  },
+  {
+    "id": "maize",
+    "name": "Maize (Corn)",
+    "soilCompatibility": {
+      "Black cotton": 0.65,
+      "Red loamy": 0.85,
+      "Alluvial": 0.8,
+      "Sandy": 0.35
+    },
+    "minViableAcreage": 0.5,
+    "minViableReason": "Maize requires 0.5 acre minimum for wind-pollination efficiency and viable harvesting lots.",
+    "waterNeedCategory": "Medium",
+    "waterNeedMmPerWeek": 40,
+    "typicalYieldPerAcre": "25-35 quintals",
+    "marketPrice": "₹2,090-2,200/quintal MSP",
+    "growingSeason": "Kharif (Jun-Oct) / Rabi (Oct-Feb)",
+    "groundwaterDepthSuitability": {
+      "shallow": {
+        "rangeDescription": "< 10 meters",
+        "score": 0.9
+      },
+      "medium": {
+        "rangeDescription": "10-30 meters",
+        "score": 0.65
+      },
+      "deep": {
+        "rangeDescription": "> 30 meters",
+        "score": 0.3
+      }
+    }
+  },
+  {
+    "id": "groundnut",
+    "name": "Groundnut (Peanut)",
+    "soilCompatibility": {
+      "Black cotton": 0.35,
+      "Red loamy": 0.85,
+      "Alluvial": 0.6,
+      "Sandy": 0.9
+    },
+    "minViableAcreage": 0.25,
+    "minViableReason": "Groundnut can be grown on small plots; 0.25 acre sufficient for manual harvesting and household or market sale.",
+    "waterNeedCategory": "Low",
+    "waterNeedMmPerWeek": 20,
+    "typicalYieldPerAcre": "6-10 quintals",
+    "marketPrice": "₹5,850-6,377/quintal MSP",
+    "growingSeason": "Kharif (Jun-Oct)",
+    "groundwaterDepthSuitability": {
+      "shallow": {
+        "rangeDescription": "< 10 meters",
+        "score": 0.9
+      },
+      "medium": {
+        "rangeDescription": "10-30 meters",
+        "score": 0.8
+      },
+      "deep": {
+        "rangeDescription": "> 30 meters",
+        "score": 0.6
+      }
+    }
+  },
+  {
+    "id": "chilli",
+    "name": "Chilli (Mirchi)",
+    "soilCompatibility": {
+      "Black cotton": 0.8,
+      "Red loamy": 0.85,
+      "Alluvial": 0.6,
+      "Sandy": 0.3
+    },
+    "minViableAcreage": 0.25,
+    "minViableReason": "Chilli is a high-value crop viable on small plots; 0.25 acre can yield significant market income.",
+    "waterNeedCategory": "Medium",
+    "waterNeedMmPerWeek": 30,
+    "typicalYieldPerAcre": "8-15 quintals (dry)",
+    "marketPrice": "₹8,000-18,000/quintal (market rate, varies widely)",
+    "growingSeason": "Kharif (Jun-Oct) / Rabi (Sep-Feb)",
+    "groundwaterDepthSuitability": {
+      "shallow": {
+        "rangeDescription": "< 10 meters",
+        "score": 0.9
+      },
+      "medium": {
+        "rangeDescription": "10-30 meters",
+        "score": 0.65
+      },
+      "deep": {
+        "rangeDescription": "> 30 meters",
+        "score": 0.3
+      }
+    }
+  }
+]

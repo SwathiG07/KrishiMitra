@@ -1,0 +1,66 @@
+{
+  "moderate": [
+    {
+      "crop": "cotton",
+      "action": "Apply mulch with available crop residue. Reduce irrigation interval to 3 days if borewell available.",
+      "actionTE": "అందుబాటులో ఉన్న పంట అవశేషాలతో మల్చ్ వేయండి. బోరుబావి ఉంటే నీటిపారుదల 3 రోజులకు తగ్గించండి."
+    },
+    {
+      "crop": "paddy",
+      "action": "Maintain 2-3cm standing water. If borewell available, irrigate today. Else, let field dry and apply life-saving irrigation when available.",
+      "actionTE": "2-3 సెం.మీ నీరు నిలపండి. బోరుబావి ఉంటే ఈరోజే నీరు పెట్టండి."
+    },
+    {
+      "crop": "redgram",
+      "action": "Red gram is drought-tolerant. No immediate action needed. Monitor for wilting.",
+      "actionTE": "కందులు కరువు తట్టుకుంటాయి. ప్రస్తుతం చర్య అవసరం లేదు. వాడిపోతున్నాయా గమనించండి."
+    },
+    {
+      "crop": "maize",
+      "action": "Critical if tasseling stage. Irrigate today if borewell available; else apply mulch.",
+      "actionTE": "పూత దశలో ఉంటే ప్రమాదం. బోరుబావి ఉంటే ఈరోజే నీరు పెట్టండి; లేకుంటే మల్చ్ వేయండి."
+    },
+    {
+      "crop": "groundnut",
+      "action": "Conserve soil moisture — apply mulch layer. Avoid disturbing soil around plants.",
+      "actionTE": "నేల తేమ కాపాడండి — మల్చ్ పొర వేయండి."
+    },
+    {
+      "crop": "chilli",
+      "action": "Irrigate with drip/sprinkler if available. Apply 50% more mulch around base of plants.",
+      "actionTE": "డ్రిప్/స్ప్రింక్లర్ ఉంటే నీరు పెట్టండి. మొక్కల చుట్టూ 50% ఎక్కువ మల్చ్ వేయండి."
+    }
+  ],
+  "severe": [
+    {
+      "crop": "cotton",
+      "action": "URGENT: Irrigate immediately if any water source available. Contact nearest RSK for emergency relief guidance.",
+      "actionTE": "అత్యవసరం: ఏదైనా నీటి వనరు ఉంటే వెంటనే నీరు పెట్టండి. సమీపంలోని RSK ను సంప్రదించండి."
+    },
+    {
+      "crop": "paddy",
+      "action": "URGENT: Paddy cannot survive prolonged dry spell. Arrange emergency irrigation or contact RSK for crop insurance guidance.",
+      "actionTE": "అత్యవసరం: వరి ఎక్కువ కాలం వర్షాభావం తట్టుకోదు. అత్యవసర నీటిపారుదల ఏర్పాటు చేయండి."
+    },
+    {
+      "crop": "redgram",
+      "action": "Apply heavy mulch. Red gram can survive but monitor closely for wilting. Contact RSK if leaves curl.",
+      "actionTE": "భారీ మల్చ్ వేయండి. ఆకులు ముడుచుకుంటే RSK సంప్రదించండి."
+    },
+    {
+      "crop": "maize",
+      "action": "URGENT: Maize at flowering is highly vulnerable. Emergency irrigation essential. Contact RSK for crop loss assessment.",
+      "actionTE": "అత్యవసరం: పూత దశలో మొక్కజొన్న చాలా ప్రమాదకరం. అత్యవసర నీటిపారుదల తప్పనిసరి."
+    },
+    {
+      "crop": "groundnut",
+      "action": "Apply thick mulch layer. Groundnut can tolerate moderate stress but peg formation will be affected.",
+      "actionTE": "మందపాటి మల్చ్ పొర వేయండి. వేరుశెనగ మితమైన ఒత్తిడి తట్టుకుంటుంది."
+    },
+    {
+      "crop": "chilli",
+      "action": "URGENT: Emergency drip irrigation needed. Flower/fruit drop likely. Contact RSK for guidance.",
+      "actionTE": "అత్యవసరం: అత్యవసర డ్రిప్ నీటిపారుదల అవసరం. పువ్వు/కాయ రాలిపోవచ్చు."
+    }
+  ]
+}

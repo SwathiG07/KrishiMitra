@@ -1,0 +1,57 @@
+[
+  {
+    "id": "bollworm",
+    "name": "Bollworm Infestation",
+    "nameTE": "బొల్ వర్మ్ ముట్టడి",
+    "affectedCrops": ["cotton"],
+    "keywords": ["holes", "bore", "worm", "bollworm", "damaged bolls", "caterpillar", "larva", "boll", "boring"],
+    "severity": "High",
+    "priorityTag": "High",
+    "recommendation": "Install pheromone traps immediately. Spray recommended Bt-based bio-pesticide. Contact RSK for field visit.",
+    "recommendationTE": "వెంటనే ఫెరోమోన్ ట్రాప్లు ఏర్పాటు చేయండి. సిఫార్సు చేసిన Bt ఆధారిత జీవ పురుగుమందును స్ప్రే చేయండి."
+  },
+  {
+    "id": "nitrogen_deficiency",
+    "name": "Nitrogen Deficiency (Yellowing)",
+    "nameTE": "నత్రజని లోపం (పసుపు రంగు)",
+    "affectedCrops": ["paddy", "maize", "cotton"],
+    "keywords": ["yellow", "yellowing", "pale", "stunted", "growth", "nitrogen", "deficiency", "leaves yellow", "slow growth", "light green"],
+    "severity": "Low",
+    "priorityTag": "Low",
+    "recommendation": "Apply urea at 50kg/acre as top dressing. Ensure adequate irrigation before application.",
+    "recommendationTE": "ఎకరానికి 50 కిలోల యూరియా టాప్ డ్రెస్సింగ్గా వేయండి."
+  },
+  {
+    "id": "early_blight",
+    "name": "Early Blight",
+    "nameTE": "ఎర్లీ బ్లైట్",
+    "affectedCrops": ["chilli", "groundnut"],
+    "keywords": ["brown spots", "spots", "blight", "rings", "concentric", "lesions", "leaf spots", "brown", "drying"],
+    "severity": "Medium",
+    "priorityTag": "High",
+    "recommendation": "Remove affected leaves. Apply Mancozeb 75WP at 2.5g/litre. Avoid overhead irrigation.",
+    "recommendationTE": "ప్రభావిత ఆకులను తొలగించండి. లీటరుకు 2.5 గ్రా మాంకోజెబ్ 75WP స్ప్రే చేయండి."
+  },
+  {
+    "id": "whitefly",
+    "name": "Whitefly Infestation",
+    "nameTE": "తెల్ల ఈగ ముట్టడి",
+    "affectedCrops": ["cotton", "chilli"],
+    "keywords": ["white", "fly", "whitefly", "sticky", "honeydew", "sooty", "mold", "tiny white", "underside", "flying"],
+    "severity": "High",
+    "priorityTag": "High",
+    "recommendation": "Use yellow sticky traps. Spray neem oil 5ml/litre. Avoid broad-spectrum insecticides.",
+    "recommendationTE": "పసుపు రంగు అంటుకునే ట్రాప్లు ఉపయోగించండి. లీటరుకు 5 మి.లీ వేప నూనె స్ప్రే చేయండి."
+  },
+  {
+    "id": "root_rot",
+    "name": "Root Rot",
+    "nameTE": "వేరు కుళ్ళు",
+    "affectedCrops": ["groundnut", "redgram"],
+    "keywords": ["wilting", "wilt", "root", "rot", "drooping", "brown roots", "decay", "mushy", "waterlogged", "dying"],
+    "severity": "Medium",
+    "priorityTag": "High",
+    "recommendation": "Improve drainage immediately. Apply Trichoderma viride at 2.5kg/acre. Avoid waterlogging.",
+    "recommendationTE": "వెంటనే మురుగునీటి నిర్వహణ మెరుగుపరచండి. ఎకరానికి 2.5 కిలోల ట్రైకోడెర్మా విరిడి వేయండి."
+  }
+]
